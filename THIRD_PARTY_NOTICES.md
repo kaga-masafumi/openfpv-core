@@ -22,7 +22,7 @@ Dependencies retain their respective licenses and copyright notices.
 | NumPy 2.2.6 | NumPy developers. [BSD-3-Clause and bundled component notices](https://github.com/numpy/numpy/blob/v2.2.6/LICENSE.txt). |
 | opencv-python 4.12.0.88 | OpenCV-Python maintainers and OpenCV contributors. [MIT packaging](https://github.com/opencv/opencv-python/blob/88/LICENSE.txt), [Apache-2.0 OpenCV](https://github.com/opencv/opencv/blob/4.12.0/LICENSE). Binary wheels have [additional third-party notices](https://github.com/opencv/opencv-python/blob/88/LICENSE-3RD-PARTY.txt), including FFmpeg and, on Linux non-headless wheels, Qt. |
 | Python | Python Software Foundation and contributors. [Python license](https://docs.python.org/3/license.html). |
-| GitHub Actions checkout | GitHub and contributors. [MIT](https://github.com/actions/checkout/blob/11bd71901bbe5b1630ceea73d27597364c9af683/LICENSE). |
+| GitHub Actions checkout | GitHub and contributors. [MIT](https://github.com/actions/checkout/blob/3d3c42e5aac5ba805825da76410c181273ba90b1/LICENSE). |
 
 Before distributing firmware binaries or packaged dependencies, inventory
 the linked and bundled components, retain required notices and satisfy
