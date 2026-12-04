@@ -1,0 +1,28 @@
+name: UDP tests and firmware build
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    env:
+      PLATFORMIO_SETTING_ENABLE_TELEMETRY: "no"
+      OPENFPV_PROTOCOL_TEST: /tmp/openfpv-protocol-test
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Install dependencies
+        run: |
+          python3 -m venv .venv
+          .venv/bin/pip install platformio==6.1.18 -r tools/requirements.txt
+          .venv/bin/pip check
+      - name: Test C++ and Python wire compatibility, UDP and recording
+        run: |
+          g++ -std=c++11 -Wall -Wextra -Werror -Iinclude tests/protocol_test.cpp -o "$OPENFPV_PROTOCOL_TEST"
+          .venv/bin/python -m unittest discover -s tests -v
+      - name: Build XIAO ESP32-S3 Sense firmware
+        run: |
+          cp include/wifi_config.h.example include/wifi_config.h
+          .venv/bin/pio run -j 2

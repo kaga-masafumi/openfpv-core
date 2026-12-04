@@ -1,0 +1,10 @@
+/.pio/
+/.venv/
+/.pio-core/
+/include/wifi_config.h
+/.serena/
+__pycache__/
+*.py[cod]
+*.avi
+*.csv
+.env
