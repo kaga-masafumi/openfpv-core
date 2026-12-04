@@ -3,10 +3,16 @@
 The camera wiring and setup, JPEG packet encoder and sender, Python
 reassembler, and portions of the viewer, telemetry and host tests derive from
 [OpenFPV Rover at f8538e02635bf985ed716890c840010bb6930e48](https://github.com/kaga-masafumi/openfpv-rover/tree/f8538e02635bf985ed716890c840010bb6930e48).
-The reference revision's MIT license and copyright notice (2025–2026
-Masa_kg_fpv) are retained in [LICENSE](LICENSE). Earlier Apache-2.0 grants
-on versions previously distributed under those terms continue to apply to
-those versions. The project owner must review provenance and rights before
+The source revision was distributed under the MIT permission and disclaimer
+text included in [LICENSE](LICENSE). Its original copyright notice is retained
+here.
+
+```text
+Copyright (c) 2025-2026 Masa_kg_fpv
+```
+
+Earlier Apache-2.0 grants continue to apply to versions distributed under
+those terms. The project owner must review provenance and rights before
 making the source public.
 
 This repository distributes source and installs dependencies separately.

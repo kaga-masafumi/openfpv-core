@@ -7,6 +7,12 @@ format matches the OpenFPV Rover revision identified in the
 target configured can use this viewer. The Core firmware uses static
 configuration and has no inbound application protocol.
 
+This protocol runs over standard IPv4 UDP. Users provide IP reachability
+between sender and receiver. AP setup, radio devices and regulatory
+configuration are outside the [software support scope](../SECURITY.md).
+See the [firmware radio settings](radio_settings.md) for the camera's use of
+the SDK.
+
 ## UDP 5000
 
 | Offset | Bytes | Unsigned little-endian field |
@@ -64,8 +70,9 @@ Telemetry itself can be lost. Local send acceptance does not confirm
 delivery. The viewer accepts legacy `VID` lines that omit `rssi` and ignores
 extra fields. CSV correlation uses source IPv4, frame ID, and equal JPEG
 length with `ok=1`. Pending observations expire after two seconds and are
-limited to 128 keys. Capture one camera per run and start a new CSV after a
-camera reboot or source change.
+limited to 128 keys. Capture one camera per run. Restart the viewer with a
+new CSV after a camera reboot or source change. Reusing a viewer session
+across a reboot at the same source IP can retain the old delay reference.
 
 ## Measurement
 
