@@ -12,8 +12,8 @@ Copyright (c) 2025-2026 Masa_kg_fpv
 ```
 
 Earlier Apache-2.0 grants continue to apply to versions distributed under
-those terms. The project owner must review provenance and rights before
-making the source public.
+those terms. The project owner has completed the rights and provenance
+review for this release.
 
 This repository distributes source and installs dependencies separately.
 Dependencies retain their respective licenses and copyright notices.

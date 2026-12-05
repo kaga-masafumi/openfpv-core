@@ -1,6 +1,6 @@
 # Changelog / 変更履歴
 
-## v0.1.0 (unreleased / 公開準備中)
+## v0.1.0
 
 - Initial experimental VGA UDP/MJPEG sender for the XIAO ESP32-S3 Sense and
   Python/OpenCV receiver with latest-frame display, AVI recording and metrics.

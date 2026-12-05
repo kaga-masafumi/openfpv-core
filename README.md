@@ -5,7 +5,12 @@
 OpenFPV Core is experimental, open-source digital video streaming software
 for standard Wi-Fi/IP networks. The camera sends VGA JPEG frames over IPv4
 UDP. The Python/OpenCV viewer displays the latest complete frame and can save
-MJPEG video and link measurements. The initial target is **v0.1.0**.
+MJPEG video and link measurements. The first release is **v0.1.0**.
+
+> [!WARNING]
+> If the stream stops, the viewer retains the last image without an on-screen
+> warning. Do not use OpenFPV Core for remote operation that relies solely on
+> the video feed.
 
 ## Hardware
 
@@ -59,8 +64,7 @@ cp include/wifi_config.h.example include/wifi_config.h
 Allow inbound UDP **5000** from the camera on the trusted interface. Also allow
 UDP **8890** if collecting telemetry. Avoid guest/client isolation between the
 camera and receiver. Run the viewer and press **q** or **Esc** to exit. The
-terminal reports received and viewed FPS. During a stream interruption, the
-window retains the last image without an on-screen status indicator.
+terminal reports received and viewed FPS.
 
 ```sh
 .venv/bin/python -m tools.udp_viewer
@@ -125,6 +129,6 @@ incomplete. This observation is a historical reference for future controlled
 range tests, with no verified v0.1.0 range or reliability at that distance.
 
 Project code is [MIT licensed](LICENSE). See [third-party notices](THIRD_PARTY_NOTICES.md)
-for the Rover source revision, attribution and dependency licenses. Owner
-rights review is required before public distribution.
+for the Rover source revision, attribution and dependency licenses. The
+project owner has completed the rights review for this release.
 [Changelog](CHANGELOG.md) · [v0.1.0 release notes](docs/release-notes-v0.1.0.md)
